@@ -1,1 +1,1 @@
-* Home[Home](Homepage)
+* [Home](Homepage)
